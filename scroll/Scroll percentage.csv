@@ -1,0 +1,23 @@
+﻿content,איוונט,פרמטרים,תיאור,הערות
+All Events,All Events,"dc_path,
+page_title,
+ad_blocker, // true or false
+location_permission, // Only for Apps: true or false
+user_status // the current status of the user: guest / registered / subscribed
+app_version // relevant Only for apps
+app_build_number // relevant Only for apps
+***
+","יש לשלוח את חבילה הפרמטרים האלו בכל איוונט, ללא קשר למה שהיוזר עושה",
+,25_scroll_depth/ 50_scroll_depth/75_scroll_depth/100_scroll_depth,"article_id // {Only in Article pages}
+author_name // the author_name of the content clicked
+editor_name // the editor_name of the content clicked 
+date_modified
+date_published
+article_tags
+channel_name // If HP then ""דף הבית"" else {The name of the channel}
+word_count // The amount of words in article, if home page- no need.
+videos_count // The amount of videos in article, if home page- no need.
+page_type = ""Article""/ ""Home page""
+
+
+",,"חישוב אחוזי גלילה לפי ה BODY כנקודת ייחוס (BODY = גוף הכתבה עצמה), תוך כדי התייחסות ליוצאים מן הכלל כמו כתבה ללא תוכן , תוכן קצר מאוד וכו'."
